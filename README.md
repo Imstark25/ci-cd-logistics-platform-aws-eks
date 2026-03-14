@@ -1,1 +1,1 @@
-# ci-cd-logistics-platform-aws-eks
+# Placeholder for README.md
